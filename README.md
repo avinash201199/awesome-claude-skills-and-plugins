@@ -118,6 +118,7 @@ Skills and plugins maintained by the teams that build the tools.
 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Agent skills published by Jane Street. | ![](https://img.shields.io/github/stars/janestreet/agent_skills?style=flat-square&label=) |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Google's plugin for designing and reviewing software with agents. | ![](https://img.shields.io/github/stars/google/elephant-goldfish-model?style=flat-square&label=) |
 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | Every's Compound Engineering plugin: plan, build, review, and make each cycle improve the next. | ![](https://img.shields.io/github/stars/EveryInc/compound-engineering-plugin?style=flat-square&label=) |
+| [moonlitnayeem/fairvalid-ai](https://github.com/moonlitnayeem/fairvalid-ai) | Official email-verification and FairMatch skills using authenticated FairValid MCP; account and shared free-credit limits apply. | ![](https://img.shields.io/github/stars/moonlitnayeem/fairvalid-ai?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
