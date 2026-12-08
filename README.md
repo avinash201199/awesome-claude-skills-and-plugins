@@ -73,7 +73,7 @@ cp -r <repo>/skills/<skill-name> .claude/skills/
 - [📱 Mobile](#mobile) (4)
 - [🎮 Game Development](#game-development) (3)
 - [💹 Finance & Trading](#finance-trading) (2)
-- [📝 Writing, Docs & Productivity](#writing-docs-productivity) (10)
+- [📝 Writing, Docs & Productivity](#writing-docs-productivity) (11)
 - [🏗️ Build & Manage Your Own Skills](#build-manage-your-own-skills) (6)
 - [📚 Learning Resources](#learning-resources) (3)
 - [🌟 Other Awesome Lists](#other-awesome-lists) (10)
@@ -499,6 +499,7 @@ Skills for LinkedIn, Instagram, YouTube, X and Reddit. Use them to draft and res
 |---|---|---|
 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | Local AI office suite plus a skill to create real .docx/.xlsx/.pptx files. | ![](https://img.shields.io/github/stars/genspark-ai/genoffice?style=flat-square&label=) |
 | [blader/humanizer](https://github.com/blader/humanizer) | Removes the tell-tale signs of AI-generated writing. | ![](https://img.shields.io/github/stars/blader/humanizer?style=flat-square&label=) |
+| [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill) | Native DOCX/PPTX rewrite skill (Arabic + multilang in-document). | ![](https://img.shields.io/github/stars/humanpen/humanpen-skill?style=flat-square&label=) |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Official Obsidian skills: Markdown, Bases and JSON Canvas. | ![](https://img.shields.io/github/stars/obsidianmd/obsidian-skills?style=flat-square&label=) |
 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | Popular content-creation skill collection. | ![](https://img.shields.io/github/stars/JimLiu/baoyu-skills?style=flat-square&label=) |
 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | Distills how a person thinks into a reusable skill. | ![](https://img.shields.io/github/stars/alchaincyf/nuwa-skill?style=flat-square&label=) |
