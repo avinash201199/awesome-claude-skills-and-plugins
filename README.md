@@ -118,6 +118,7 @@ Skills and plugins maintained by the teams that build the tools.
 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Agent skills published by Jane Street. | ![](https://img.shields.io/github/stars/janestreet/agent_skills?style=flat-square&label=) |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Google's plugin for designing and reviewing software with agents. | ![](https://img.shields.io/github/stars/google/elephant-goldfish-model?style=flat-square&label=) |
 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | Every's Compound Engineering plugin: plan, build, review, and make each cycle improve the next. | ![](https://img.shields.io/github/stars/EveryInc/compound-engineering-plugin?style=flat-square&label=) |
+| [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) | Score CRM leads, check data quality and prepare outreach drafts with Lead Scorer's hosted MCP server. | ![](https://img.shields.io/github/stars/nymphar-ai/lead-scorer-plugin?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
