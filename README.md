@@ -66,7 +66,7 @@ cp -r <repo>/skills/<skill-name> .claude/skills/
 - [🎬 Video, Animation & 3D](#video-animation-3d) (11)
 - [📈 Marketing, SEO & Growth](#marketing-seo-growth) (25)
 - [📣 Social Media & Creators](#social-media-creators) (25)
-- [💼 Career & Job Search](#career-job-search) (1)
+- [💼 Career & Job Search](#career-job-search) (2)
 - [🔬 Research & Science](#research-science) (5)
 - [🛡️ Security (Defensive)](#security-defensive) (16)
 - [☁️ Cloud & DevOps](#cloud-devops) (7)
@@ -397,6 +397,7 @@ Skills for LinkedIn, Instagram, YouTube, X and Reddit. Use them to draft and res
 | Repository | What it does | Stars |
 |---|---|---|
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Scans job boards, scores roles against your CV, tailors resumes and cover letters, tracks applications. | ![](https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat-square&label=) |
+| [gehrm-ca/job-search-autopilot](https://github.com/gehrm-ca/job-search-autopilot) | Finds who can refer you at each company, drafts the note for you to send, tailors a resume from facts you've confirmed, and prepares you for interviews. | ![](https://img.shields.io/github/stars/gehrm-ca/job-search-autopilot?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
